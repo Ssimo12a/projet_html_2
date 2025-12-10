@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delicious Bites Menu</title>
+    <style>
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(120deg, #ffe6e6, #ffcccc);
+            color: #333;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 3em;
+            margin: 20px 0;
+            color: #ff4d4d;
+            text-shadow: 1px 1px 2px #fff;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 2em;
+            margin: 30px 0 15px 0;
+            color: #cc0000;
+        }
+
+       
+        .menu-section {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        
+        .menu-card {
+            background-color: #fff3f3;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            width: 250px;
+            padding: 15px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+        }
+
+        .menu-card strong {
+            display: block;
+            font-size: 1.2em;
+            margin-bottom: 10px;
+            color: #ff1a1a;
+        }
+
+        .menu-card p {
+            font-size: 0.95em;
+            line-height: 1.4;
+        }
+
+        
+        .contact-link {
+            display: block;
+            text-align: center;
+            margin: 40px 0;
+            font-size: 1.2em;
+            text-decoration: none;
+            color: #ffffff;
+            background-color: #ff4d4d;
+            padding: 12px 25px;
+            border-radius: 10px;
+            width: 250px;
+            margin-left: auto;
+            margin-right: auto;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+
+        .contact-link:hover {
+            background-color: #cc0000;
+            transform: scale(1.05);
+        }
+
+     
+        @media (max-width: 600px) {
+            .menu-card {
+                width: 90%;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Delicious Bnine 😋</h1>
+
+   
+    <h2>Appetizers</h2>
+    <div class="menu-section">
+        <div class="menu-card">
+            <strong>Caprese Salad</strong>
+            <p>Fresh tomatoes, mozzarella, and basil drizzled with balsamic glaze.</p>
+        </div>
+        <div class="menu-card">
+            <strong>Bruschetta</strong>
+            <p>Grilled bread topped with fresh tomatoes, garlic, and olive oil.</p>
+        </div>
+        <div class="menu-card">
+            <strong>Stuffed Mushrooms</strong>
+            <p>Button mushrooms filled with cheese, herbs, and breadcrumbs.</p>
+        </div>
+    </div>
+
+    
+    <h2>Main Courses</h2>
+    <div class="menu-section">
+        <div class="menu-card">
+            <strong>Grilled Salmon</strong>
+            <p>Salmon fillet seasoned and grilled to perfection, served with lemon butter sauce.</p>
+        </div>
+        <div class="menu-card">
+            <strong>Chicken Alfredo Pasta</strong>
+            <p>Fettuccine pasta tossed in creamy Alfredo sauce with grilled chicken.</p>
+        </div>
+        <div class="menu-card">
+            <strong>Vegetable Stir Fry</strong>
+            <p>Fresh vegetables sautéed with soy sauce and sesame seeds, served with rice.</p>
+        </div>
+    </div>
+
+   
+    <h2>Desserts</h2>
+    <div class="menu-section">
+        <div class="menu-card">
+            <strong>Chocolate Fondue</strong>
+            <p>Assorted fruits and marshmallows served with rich chocolate fondue.</p>
+        </div>
+        <div class="menu-card">
+            <strong>Cheesecake</strong>
+            <p>Creamy cheesecake with a graham cracker crust and strawberry topping.</p>
+        </div>
+        <div class="menu-card">
+            <strong>Apple Crumble</strong>
+            <p>Baked apples with cinnamon and sugar, topped with a buttery crumble.</p>
+        </div>
+    </div>
+
+    <a href="contact.html" class="contact-link">Contact us for reservations</a>
+
+</body>
+</html>
